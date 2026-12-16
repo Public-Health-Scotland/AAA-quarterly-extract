@@ -14,13 +14,13 @@ library(stringr)
 # Values to change every run ----------------------------------------------
 
 # YYYY and MM of quarterly run (e.g. 12 for Dec, 03 for March)
-yymm <- "202609"
+yymm <- "202612"
 
 # date data was downloaded from Atos - should always be 1st of quarterly month
-date_download <- "20260901"
+date_download <- "20261201"
 
 # previous yymm value (3 months prior to current yymm)
-previous <- "202606"
+previous <- "202609"
 
 
 # Values to change when lookups change ------------------------------------
@@ -31,7 +31,7 @@ gp_path <- paste0("/conf/linkage/output/lookups/Unicode/National Reference Files
                   "/gpprac.csv") 
 
 simd_path <- paste0("/conf/linkage/output/lookups/Unicode/Deprivation",
-                    "/postcode_2025_2_simd2020v2.rds")
+                    "/postcode_2026_1_simd2020v2.rds")
 
 
 
